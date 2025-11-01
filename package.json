@@ -1,0 +1,73 @@
+{
+  "name": "casthub-client",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "tstart": "vite start",
+    "tbuild": "tsc && vite build && xcopy tizen\\* dist && tizen.bat build-web -- dist && tizen.bat package -t wgt -s CastHub -- dist/.buildResult",
+    "tsbuild": "tizen.bat build-web -- dist && tizen.bat package -t wgt -s CastHub -- dist/.buildResult",
+    "tdeploy": "tizen.bat install -n CastHub.wgt -- dist/.buildResult",
+    "ttest": "vite test",
+    "teject": "vite eject",
+    "webOS": "ares-package ./webOS -o ./webOS/build",
+    "webOSDebug": "ares-package --no-minify ./webOS -o ./webOS/build"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "engines": {
+    "npm": ">=10.5.0",
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.5",
+    "@microsoft/applicationinsights-web": "^3.3.2",
+    "@mui/material": "^5.15.17",
+    "@testing-library/jest-dom": "^4.2.4",
+    "@testing-library/react": "^9.3.2",
+    "@testing-library/user-event": "^7.1.2",
+    "@vitejs/plugin-legacy": "^5.4.1",
+    "axios": "^1.7.2",
+    "eslint-config-next": "^14.2.3",
+    "react": "^18.3.1",
+    "react-app-polyfill": "^1.0.6",
+    "react-dom": "^18.2.0",
+    "react-player": "^2.16.0",
+    "react-qrcode-logo": "^3.0.0",
+    "react-scripts": "^5.0.1",
+    "tizen-tv-webapis": "^2.0.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@types/uuid": "^9.0.8",
+    "@typescript-eslint/eslint-plugin": "^7.8.0",
+    "@typescript-eslint/parser": "^7.2.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.0.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.6",
+    "typescript": "^4.0.0",
+    "vite": "^5.2.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

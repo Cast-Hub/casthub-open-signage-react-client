@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+webOS/build
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Tooling caches and artifacts
+.eslintcache
+*.tsbuildinfo
+coverage/
+.vite/
+
+# OS-specific cruft
+Thumbs.db
+
+# IDE project files
+.project
+.settings/
+*.iml
+
+# Platform/build artifacts
+*.wgt
+tizen/.buildResult/
+
+# Certificates/keys (prevent accidental commits)
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer

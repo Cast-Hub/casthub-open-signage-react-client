@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2015",
+    "useDefineForClassFields": true,
+    "lib": [
+      "ES2015",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "allowJs": true, // Allows JavaScript files to be imported into the project
+    "checkJs": false, // Set to true if you want TypeScript to check JS files for errors
+    "esModuleInterop": true, // Enables default module imports interoperability between CommonJS and ESModules
+    /* Bundler mode */
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "jsx": "react", // Make sure this is set for React projects
+    "isolatedModules": true,
+    "noEmit": true,
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": [
+    "src"
+  ],
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "plugins": [
+    "@babel/plugin-transform-private-methods",
+    
+    // other plugins...
+  ]
+}

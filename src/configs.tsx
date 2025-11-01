@@ -1,0 +1,9 @@
+const DEFAULT_SIGNUP = "https://signup.cast-hub.com";
+export const SignupHost: string = (import.meta as any).env?.VITE_SIGNUP_HOST ?? DEFAULT_SIGNUP;
+export const VerifyUrl: string = (import.meta as any).env?.VITE_VERIFY_URL ?? SignupHost;
+export const TitleText = "Sign in to CastHub";
+export const Step1Title = "On your phone or computer, go to:";
+export const Step2Title = "Enter this code:";
+export const Step3Title = "Sign in to your CastHub account:";
+export const Step3Text = "This page will refresh when completed";
+export const QRCodeText = "Or scan with your phone to signup";

@@ -1,0 +1,38 @@
+{
+  "id": "com.casthub.casthub",
+  "version": "1.0.5",
+  "vendor": "CastHub",
+  "type": "web",
+  "main": "index.html",
+  "title": "CastHub",
+  "icon": "logo80.jpg",
+  "largeIcon": "logo130.jpg",
+  "appDescription": "CastHub Digital Signage Solution",
+  "resolution": "1920x1080",
+  "bgColor": "#083639",
+  "iconColor": "white",
+  "bgImage": "bg_1920x1080.png",
+  "closeOnRotation": false,
+  "disableBackHistoryAPI": false,
+  "handlesRelaunch": false,
+  "splashBackground": "bg_1920x1080.png",
+  "splashColor": "#083639",
+  "splashFitModeOnPortrait": "width",
+  "requiredMemory": 20,
+  "supportPortraitMode": true,
+  "supportTouchMode": "virtual",
+  "transparent": false,
+  "virtualTouch": {
+    "verticalThreshold": 20,
+    "horizontalThreshold": 50,
+    "positionEventOnPress": true,
+    "shortTouchThreshold": 30
+  },
+  "accessibility": {
+    "supportsAudioGuidance": true
+  },
+  "screenSaverProperties": {
+    "preferredType": 3
+  },
+  "useGalleryMode": true
+}
